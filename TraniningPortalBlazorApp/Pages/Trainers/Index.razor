@@ -1,0 +1,77 @@
+﻿@page "/trainers"
+
+<div class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3><i class="bi bi-people-fill"></i> Trainers</h3>
+        <a href="/trainers/create" class="btn btn-success">
+            <i class="bi bi-plus-circle"></i> Create New
+        </a>
+    </div>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-body">
+            @if (trainers == null)
+            {
+                <div class="text-center py-4">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p class="mt-2 text-muted">Loading trainers...</p>
+                </div>
+            }
+            else if (!trainers.Any())
+            {
+                <p class="text-muted fw-semibold">No trainers available.</p>
+            }
+            else
+            {
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Trainer ID</th>
+                                <th>Name</th>
+                                <th>Trainer Type</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th colspan="5">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var trnr in trainers)
+                            {
+                                <tr>
+                                    <td>@trnr.TrainerId</td>
+                                    <td>@trnr.TrainerName</td>
+                                    <td>@trnr.TrainerType</td>
+                                    <td>@trnr.Email</td>
+                                    <td>@trnr.Phone</td>
+                                    <td>
+                                        <a href="/trainers/details/@trnr.TrainerId" class="btn btn-info btn-sm">
+                                            <i class="bi bi-info-circle"></i> Details
+                                        </a>
+                                    </td>
+                                    <td>
+                                        <a href="/trainers/edit/@trnr.TrainerId" class="btn btn-warning btn-sm">
+                                            <i class="bi bi-pencil-square"></i> Edit
+                                        </a>
+                                    </td>
+                                    <td>
+                                        <a href="/trainers/delete/@trnr.TrainerId" class="btn btn-danger btn-sm">
+                                            <i class="bi bi-trash"></i> Delete
+                                        </a>
+                                    </td>
+                                    <td>
+                                        <a href="/trainers/type/@trnr.TrainerType" class="btn btn-secondary btn-sm">
+                                            <i class="bi bi-tag"></i> Type
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+        </div>
+    </div>
+</div>

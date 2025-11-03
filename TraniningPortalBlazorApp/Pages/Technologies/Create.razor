@@ -1,0 +1,64 @@
+﻿@page "/technologies/create"
+
+<div class="container my-5">
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-success text-white">
+            <h4 class="mb-0">
+                <i class="bi bi-plus-circle"></i> Create Technology
+            </h4>
+        </div>
+
+        <div class="card-body">
+            <EditForm Model="@technology" OnValidSubmit="SaveTechnology" class="needs-validation">
+                <DataAnnotationsValidator />
+                <ValidationSummary class="text-danger mb-3" />
+
+                <div class="mb-3 row">
+                    <label class="col-sm-3 col-form-label fw-semibold">Technology ID:</label>
+                    <div class="col-sm-9">
+                        <InputNumber @bind-Value="technology.TechnologyId" class="form-control" />
+                        <ValidationMessage For="@(() => technology.TechnologyId)" class="text-danger" />
+                    </div>
+                </div>
+
+                <div class="mb-3 row">
+                    <label class="col-sm-3 col-form-label fw-semibold">Name:</label>
+                    <div class="col-sm-9">
+                        <InputText @bind-Value="technology.TechName" class="form-control" />
+                        <ValidationMessage For="@(() => technology.TechName)" class="text-danger" />
+                    </div>
+                </div>
+
+                <div class="mb-3 row">
+                    <label class="col-sm-3 col-form-label fw-semibold" for="TechLevel">Level:</label>
+                    <div class="col-sm-9">
+                        <InputSelect id="TechLevel" @bind-Value="technology.TechLevel" class="form-select">
+                            <option value="">-- Select Tech Level --</option>
+                            <option value="B">Basic</option>
+                            <option value="I">Intermediate</option>
+                            <option value="A">Advanced</option>
+                        </InputSelect>
+                        <ValidationMessage For="@(() => technology.TechLevel)" class="text-danger" />
+                    </div>
+                </div>
+
+                <div class="mb-3 row">
+                    <label class="col-sm-3 col-form-label fw-semibold">Duration (weeks):</label>
+                    <div class="col-sm-9">
+                        <InputNumber @bind-Value="technology.Duration" class="form-control" />
+                        <ValidationMessage For="@(() => technology.Duration)" class="text-danger" />
+                    </div>
+                </div>
+
+                <div class="text-end">
+                    <button type="submit" class="btn btn-success me-2">
+                        <i class="bi bi-save"></i> Save
+                    </button>
+                    <a href="/technologies" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left"></i> Back to List
+                    </a>
+                </div>
+            </EditForm>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,56 @@
+﻿@page "/trainers/edit/{trainerid:int}"
+
+<div class="container my-5">
+    <div class="card shadow-sm border-0 mx-auto" style="max-width:600px;">
+        <div class="card-header bg-warning text-dark">
+            <h4 class="mb-0">
+                <i class="bi bi-pencil-square"></i> Edit Trainer
+            </h4>
+        </div>
+
+        <div class="card-body">
+            <EditForm Model="@trainer">
+                <DataAnnotationsValidator />
+                <ValidationSummary class="text-danger" />
+
+                <div class="mb-3">
+                    <label class="form-label"><strong>Trainer ID:</strong></label>
+                    <span class="ms-2">@trainer.TrainerId</span>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label"><strong>Name:</strong></label>
+                    <InputText @bind-Value="trainer.TrainerName" class="form-control" />
+                    <ValidationMessage For="@(() => trainer.TrainerName)" class="text-danger" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label"><strong>Trainer Type:</strong></label>
+                    <InputText @bind-Value="trainer.TrainerType" class="form-control" />
+                    <ValidationMessage For="@(() => trainer.TrainerType)" class="text-danger" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label"><strong>Phone:</strong></label>
+                    <InputText @bind-Value="trainer.Phone" class="form-control" />
+                    <ValidationMessage For="@(() => trainer.Phone)" class="text-danger" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label"><strong>Email:</strong></label>
+                    <InputText @bind-Value="trainer.Email" class="form-control" />
+                    <ValidationMessage For="@(() => trainer.Email)" class="text-danger" />
+                </div>
+
+                <div class="d-flex justify-content-between mt-4">
+                    <button class="btn btn-warning" @onclick="UpdateTrainer">
+                        <i class="bi bi-save"></i> Save
+                    </button>
+                    <a href="/trainers" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left"></i> Back to List
+                    </a>
+                </div>
+            </EditForm>
+        </div>
+    </div>
+</div>

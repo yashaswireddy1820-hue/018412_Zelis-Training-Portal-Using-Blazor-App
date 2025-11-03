@@ -1,0 +1,61 @@
+﻿@page "/trainers/create"
+
+<div class="container my-5">
+    <div class="card shadow-sm border-0 mx-auto" style="max-width:600px;">
+        <div class="card-header bg-success text-white">
+            <h4 class="mb-0">
+                <i class="bi bi-person-plus-fill"></i> Create Trainer
+            </h4>
+        </div>
+
+        <div class="card-body">
+            <EditForm Model="@trainer">
+                <DataAnnotationsValidator />
+                <ValidationSummary class="text-danger" />
+
+                <div class="mb-3">
+                    <label class="form-label">Trainer Id</label>
+                    <InputNumber @bind-Value="trainer.TrainerId" class="form-control" />
+                    <ValidationMessage For="@(() => trainer.TrainerId)" class="text-danger" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Name</label>
+                    <InputText @bind-Value="trainer.TrainerName" class="form-control" />
+                    <ValidationMessage For="@(() => trainer.TrainerName)" class="text-danger" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label" for="TrainerType">Trainer Type</label>
+                    <InputSelect id="TrainerType" @bind-Value="trainer.TrainerType" class="form-select">
+                        <option value="">-- Select Type --</option>
+                        <option value="E">External</option>
+                        <option value="I">Internal</option>
+                    </InputSelect>
+                    <ValidationMessage For="@(() => trainer.TrainerType)" class="text-danger" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Phone</label>
+                    <InputText @bind-Value="trainer.Phone" class="form-control" />
+                    <ValidationMessage For="@(() => trainer.Phone)" class="text-danger" />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <InputText @bind-Value="trainer.Email" class="form-control" />
+                    <ValidationMessage For="@(() => trainer.Email)" class="text-danger" />
+                </div>
+
+                <div class="d-flex justify-content-between">
+                    <button type="button" class="btn btn-success" @onclick="SaveTrainer">
+                        <i class="bi bi-check-circle"></i> Save
+                    </button>
+                    <a href="/trainers" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left"></i> Back to List
+                    </a>
+                </div>
+            </EditForm>
+        </div>
+    </div>
+</div>

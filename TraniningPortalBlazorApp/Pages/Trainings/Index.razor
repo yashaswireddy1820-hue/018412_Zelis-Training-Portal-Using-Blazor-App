@@ -1,0 +1,75 @@
+﻿@page "/trainings"
+
+<div class="container my-5">
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-primary text-white">
+            <h4 class="mb-0"><i class="bi bi-calendar2-check-fill"></i> Trainings</h4>
+        </div>
+
+        <div class="card-body">
+            @if (Trainings == null)
+            {
+                <p class="text-center"><em>Loading.......</em></p>
+            }
+            else if (!Trainings.Any())
+            {
+                <p class="text-center text-muted"><em>No trainings found.</em></p>
+            }
+            else
+            {
+                <div class="mb-3 text-end">
+                    <a href="/trainings/create" class="btn btn-success">
+                        <i class="bi bi-plus-circle"></i> Create New
+                    </a>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle">
+                        <thead class="table-dark text-center">
+                            <tr>
+                                <th>Training Id</th>
+                                <th>Trainer Id</th>
+                                <th>Technology Id</th>
+                                <th>Start Date</th>
+                                <th>End Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var training in Trainings)
+                            {
+                                <tr class="text-center">
+                                    <td>@training.TrainingId</td>
+                                    <td>@training.TrainerId</td>
+                                    <td>@training.TechnologyId</td>
+                                    <td>@training.StartDate.ToShortDateString()</td>
+                                    <td>@training.EndDate.ToShortDateString()</td>
+                                    <td>
+                                        <a class="btn btn-sm btn-info m-1" href="/trainings/details/@training.TrainingId">
+                                            Details
+                                        </a>
+                                        <a class="btn btn-sm btn-warning m-1" href="/trainings/edit/@training.TrainingId">
+                                            Edit
+                                        </a>
+                                        <a class="btn btn-sm btn-danger m-1" href="/trainings/delete/@training.TrainingId">
+                                            Delete
+                                        </a>
+                                        <a class="btn btn-sm btn-secondary m-1" href="/traineeindex/@training.TrainingId">
+                                            Trainee
+                                        </a>
+                                        <a class="btn btn-sm btn-primary m-1" href="/trainings/bytechnology/@training.TechnologyId">
+                                            By Technology
+                                        </a>
+                                        <a class="btn btn-sm btn-success m-1" href="/trainings/bytrainer/@training.TrainerId">
+                                            By Trainer
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+        </div>
+    </div>
+</div>

@@ -1,0 +1,52 @@
+﻿@page "/trainee/edit/{TId:int}/{eid:int}"
+
+<div class="container my-5">
+    <div class="card shadow-sm border-0">
+        <div class="card-header bg-warning text-dark">
+            <h4 class="mb-0"><i class="bi bi-pencil-square"></i> Edit Trainee</h4>
+        </div>
+
+        <div class="card-body">
+            @if (trainee == null)
+            {
+                <p class="text-muted"><em>Loading...</em></p>
+            }
+            else
+            {
+                <EditForm Model="@trainee">
+                    <DataAnnotationsValidator />
+                    <ValidationSummary />
+
+                    <div class="mb-3 row">
+                        <label class="col-sm-3 col-form-label">Training Id:</label>
+                        <div class="col-sm-9">
+                            <input class="form-control" value="@trainee.TrainingId" readonly />
+                        </div>
+                    </div>
+
+                    <div class="mb-3 row">
+                        <label class="col-sm-3 col-form-label">Employee Id:</label>
+                        <div class="col-sm-9">
+                            <input class="form-control" value="@trainee.EmpId" readonly />
+                        </div>
+                    </div>
+
+                    <div class="mb-3 row">
+                        <label class="col-sm-3 col-form-label">Status:</label>
+                        <div class="col-sm-9">
+                            <InputText class="form-control" @bind-Value="trainee.Status" />
+                            <ValidationMessage For="@(() => trainee.Status)" class="text-danger" />
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary me-2" @onclick="UpdateTrainee">
+                        <i class="bi bi-save"></i> Update Trainee
+                    </button>
+                    <a class="btn btn-secondary" href="/traineeindex/@TId">
+                        <i class="bi bi-arrow-left-circle"></i> Back to List
+                    </a>
+                </EditForm>
+            }
+        </div>
+    </div>
+</div>

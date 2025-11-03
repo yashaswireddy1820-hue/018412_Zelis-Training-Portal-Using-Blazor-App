@@ -1,0 +1,2111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\traineeindex.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\traineeedit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\traineedetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\traineedelete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\traineecreate.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\gettrainingsbytrainer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\gettrainingsbytechnology.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\gettraineebystatus.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\gettraineebyemployee.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\technologiesbylevel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\technologiesbylevel.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C5A9EB8-5FBE-4D04-8210-BD6028471C42}|TechnologyWebApi\\TechnologyWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\technologywebapi\\controllers\\technologycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C5A9EB8-5FBE-4D04-8210-BD6028471C42}|TechnologyWebApi\\TechnologyWebApi.csproj|solutionrelative:technologywebapi\\controllers\\technologycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\trainersbytype.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\employees\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\employees\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\employees\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\employees\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\employees\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\traineedelete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08F9866-20F0-417B-9384-2646C3607844}|TrainerWebApi\\TrainerWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainerwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E08F9866-20F0-417B-9384-2646C3607844}|TrainerWebApi\\TrainerWebApi.csproj|solutionrelative:trainerwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\traineecreate.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050FB8AF-ECCA-4DCC-99F6-436BFD0AC038}|TrainingWebApi\\TrainingWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainingwebapi\\controllers\\traineecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050FB8AF-ECCA-4DCC-99F6-436BFD0AC038}|TrainingWebApi\\TrainingWebApi.csproj|solutionrelative:trainingwebapi\\controllers\\traineecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Employee.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\traininglibrary\\models\\zelistrainingdb4context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|solutionrelative:traininglibrary\\models\\zelistrainingdb4context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E37EFBF-80D8-4F4C-9801-BC933594A409}|EmployeeWebApi\\EmployeeWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\employeewebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E37EFBF-80D8-4F4C-9801-BC933594A409}|EmployeeWebApi\\EmployeeWebApi.csproj|solutionrelative:employeewebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\traineeindex.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\gettrainingsbytrainer.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050FB8AF-ECCA-4DCC-99F6-436BFD0AC038}|TrainingWebApi\\TrainingWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainingwebapi\\controllers\\trainingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050FB8AF-ECCA-4DCC-99F6-436BFD0AC038}|TrainingWebApi\\TrainingWebApi.csproj|solutionrelative:trainingwebapi\\controllers\\trainingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\gettraineebyemployee.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\gettrainingsbytechnology.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\gettraineebystatus.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\traineeedit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\traineedetails.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28E09D-B142-47FB-8CEC-B508C2C57CDA}|..\\UserLibrary\\UserLibrary.csproj|c:\\blazor\\project\\userlibrary\\userlibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainings\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\models\\trainee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86E0F685-EC50-40D0-AAF3-42B0007A31FB}|..\\UserWebApi\\UserWebApi.csproj|c:\\blazor\\project\\userwebapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\authentication\\customauthstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\authentication\\browserstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28E09D-B142-47FB-8CEC-B508C2C57CDA}|..\\UserLibrary\\UserLibrary.csproj|c:\\blazor\\project\\userlibrary\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28E09D-B142-47FB-8CEC-B508C2C57CDA}|..\\UserLibrary\\UserLibrary.csproj|c:\\blazor\\project\\userlibrary\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28E09D-B142-47FB-8CEC-B508C2C57CDA}|..\\UserLibrary\\UserLibrary.csproj|c:\\blazor\\project\\userlibrary\\repos\\efuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28E09D-B142-47FB-8CEC-B508C2C57CDA}|..\\UserLibrary\\UserLibrary.csproj|c:\\blazor\\project\\userlibrary\\models\\userdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\register.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\login.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86E0F685-EC50-40D0-AAF3-42B0007A31FB}|..\\UserWebApi\\UserWebApi.csproj|c:\\blazor\\project\\userwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CAE358-99E4-4BD1-A4ED-AA4A641E62FC}|AuthenticationWebApi\\AuthenticationWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\authenticationwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CAE358-99E4-4BD1-A4ED-AA4A641E62FC}|AuthenticationWebApi\\AuthenticationWebApi.csproj|solutionrelative:authenticationwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/UserDB/True/SqlTable/dbo.UserRoles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/UserDB/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/UserDB/True/SqlTable/dbo.Roles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E37EFBF-80D8-4F4C-9801-BC933594A409}|EmployeeWebApi\\EmployeeWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\employeewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E37EFBF-80D8-4F4C-9801-BC933594A409}|EmployeeWebApi\\EmployeeWebApi.csproj|solutionrelative:employeewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CAE358-99E4-4BD1-A4ED-AA4A641E62FC}|AuthenticationWebApi\\AuthenticationWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\authenticationwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{15CAE358-99E4-4BD1-A4ED-AA4A641E62FC}|AuthenticationWebApi\\AuthenticationWebApi.csproj|solutionrelative:authenticationwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86E0F685-EC50-40D0-AAF3-42B0007A31FB}|..\\UserWebApi\\UserWebApi.csproj|c:\\blazor\\project\\userwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\trainersbytype.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\trainers\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\technologies\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\employees\\index.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\employees\\edit.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\employees\\details.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\employees\\delete.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\employees\\create.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050FB8AF-ECCA-4DCC-99F6-436BFD0AC038}|TrainingWebApi\\TrainingWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainingwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{050FB8AF-ECCA-4DCC-99F6-436BFD0AC038}|TrainingWebApi\\TrainingWebApi.csproj|solutionrelative:trainingwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65AD27E6-9407-4DD5-9D91-25105818D173}|TrainingApiGateway\\TrainingApiGateway.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainingapigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65AD27E6-9407-4DD5-9D91-25105818D173}|TrainingApiGateway\\TrainingApiGateway.csproj|solutionrelative:trainingapigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08F9866-20F0-417B-9384-2646C3607844}|TrainerWebApi\\TrainerWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainerwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E08F9866-20F0-417B-9384-2646C3607844}|TrainerWebApi\\TrainerWebApi.csproj|solutionrelative:trainerwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C5A9EB8-5FBE-4D04-8210-BD6028471C42}|TechnologyWebApi\\TechnologyWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\technologywebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C5A9EB8-5FBE-4D04-8210-BD6028471C42}|TechnologyWebApi\\TechnologyWebApi.csproj|solutionrelative:technologywebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E37EFBF-80D8-4F4C-9801-BC933594A409}|EmployeeWebApi\\EmployeeWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\employeewebapi\\employeewebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0E37EFBF-80D8-4F4C-9801-BC933594A409}|EmployeeWebApi\\EmployeeWebApi.csproj|solutionrelative:employeewebapi\\employeewebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28E09D-B142-47FB-8CEC-B508C2C57CDA}|..\\UserLibrary\\UserLibrary.csproj|c:\\blazor\\project\\userlibrary\\repos\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86E0F685-EC50-40D0-AAF3-42B0007A31FB}|..\\UserWebApi\\UserWebApi.csproj|c:\\blazor\\project\\userwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\models\\userdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\home.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\models\\isession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050FB8AF-ECCA-4DCC-99F6-436BFD0AC038}|TrainingWebApi\\TrainingWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainingwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{050FB8AF-ECCA-4DCC-99F6-436BFD0AC038}|TrainingWebApi\\TrainingWebApi.csproj|solutionrelative:trainingwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15CAE358-99E4-4BD1-A4ED-AA4A641E62FC}|AuthenticationWebApi\\AuthenticationWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\authenticationwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15CAE358-99E4-4BD1-A4ED-AA4A641E62FC}|AuthenticationWebApi\\AuthenticationWebApi.csproj|solutionrelative:authenticationwebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24111033-B2E4-43DC-9075-8B623B883BFE}|TechnologyLibrary\\TechnologyLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\technologylibrary\\models\\zelistechnologydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24111033-B2E4-43DC-9075-8B623B883BFE}|TechnologyLibrary\\TechnologyLibrary.csproj|solutionrelative:technologylibrary\\models\\zelistechnologydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\models\\technology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74A53FC7-46C0-437D-B661-51687F5F2B04}|..\\TraniningPortalBlazorApp\\TraniningPortalBlazorApp.csproj|c:\\blazor\\project\\traniningportalblazorapp\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86E0F685-EC50-40D0-AAF3-42B0007A31FB}|..\\UserWebApi\\UserWebApi.csproj|c:\\blazor\\project\\userwebapi\\userwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Blazor\\Project\\UserLibrary\\Migrations\\20251027101143_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28E09D-B142-47FB-8CEC-B508C2C57CDA}|..\\UserLibrary\\UserLibrary.csproj|c:\\blazor\\project\\userlibrary\\models\\userexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28E09D-B142-47FB-8CEC-B508C2C57CDA}|..\\UserLibrary\\UserLibrary.csproj|c:\\blazor\\project\\userlibrary\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\traininglibrary\\repos\\eftraineerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|solutionrelative:traininglibrary\\repos\\eftraineerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Trainee.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Training.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Trainer.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Technology.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EMPLOYEEDB/True/SqlTable/dbo.Emp.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\traininglibrary\\repos\\itraineerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|solutionrelative:traininglibrary\\repos\\itraineerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\traininglibrary\\repos\\eftrainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|solutionrelative:traininglibrary\\repos\\eftrainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050FB8AF-ECCA-4DCC-99F6-436BFD0AC038}|TrainingWebApi\\TrainingWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainingwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{050FB8AF-ECCA-4DCC-99F6-436BFD0AC038}|TrainingWebApi\\TrainingWebApi.csproj|solutionrelative:trainingwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\traininglibrary\\repos\\itrainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|solutionrelative:traininglibrary\\repos\\itrainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08F9866-20F0-417B-9384-2646C3607844}|TrainerWebApi\\TrainerWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainerwebapi\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E08F9866-20F0-417B-9384-2646C3607844}|TrainerWebApi\\TrainerWebApi.csproj|solutionrelative:trainerwebapi\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\traininglibrary\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B3C4FA0-A3A7-40B7-8BB3-CADE1A714FA1}|TrainingLibrary\\TrainingLibrary.csproj|solutionrelative:traininglibrary\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65AD27E6-9407-4DD5-9D91-25105818D173}|TrainingApiGateway\\TrainingApiGateway.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainingapigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{65AD27E6-9407-4DD5-9D91-25105818D173}|TrainingApiGateway\\TrainingApiGateway.csproj|solutionrelative:trainingapigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65AD27E6-9407-4DD5-9D91-25105818D173}|TrainingApiGateway\\TrainingApiGateway.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainingapigateway\\trainingapigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{65AD27E6-9407-4DD5-9D91-25105818D173}|TrainingApiGateway\\TrainingApiGateway.csproj|solutionrelative:trainingapigateway\\trainingapigateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E37EFBF-80D8-4F4C-9801-BC933594A409}|EmployeeWebApi\\EmployeeWebApi.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\employeewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E37EFBF-80D8-4F4C-9801-BC933594A409}|EmployeeWebApi\\EmployeeWebApi.csproj|solutionrelative:employeewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60323654-0EC2-4856-A0BF-489B99CEE5C1}|TrainerLibrary\\TrainerLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainerlibrary\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60323654-0EC2-4856-A0BF-489B99CEE5C1}|TrainerLibrary\\TrainerLibrary.csproj|solutionrelative:trainerlibrary\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60323654-0EC2-4856-A0BF-489B99CEE5C1}|TrainerLibrary\\TrainerLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainerlibrary\\models\\zelistrainerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60323654-0EC2-4856-A0BF-489B99CEE5C1}|TrainerLibrary\\TrainerLibrary.csproj|solutionrelative:trainerlibrary\\models\\zelistrainerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60323654-0EC2-4856-A0BF-489B99CEE5C1}|TrainerLibrary\\TrainerLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\trainerlibrary\\models\\trainerexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60323654-0EC2-4856-A0BF-489B99CEE5C1}|TrainerLibrary\\TrainerLibrary.csproj|solutionrelative:trainerlibrary\\models\\trainerexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24111033-B2E4-43DC-9075-8B623B883BFE}|TechnologyLibrary\\TechnologyLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\technologylibrary\\models\\technologyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24111033-B2E4-43DC-9075-8B623B883BFE}|TechnologyLibrary\\TechnologyLibrary.csproj|solutionrelative:technologylibrary\\models\\technologyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE2A82B6-AA2C-4712-A234-1900DED8CBC9}|EmployeeLibrary\\EmployeeLibrary.csproj|c:\\blazor\\project\\zelis training portal using dotnet full stack and azure\\employeelibrary\\employeelibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AE2A82B6-AA2C-4712-A234-1900DED8CBC9}|EmployeeLibrary\\EmployeeLibrary.csproj|solutionrelative:employeelibrary\\employeelibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28E09D-B142-47FB-8CEC-B508C2C57CDA}|..\\UserLibrary\\UserLibrary.csproj|c:\\blazor\\project\\userlibrary\\migrations\\20251027101346_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Create.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Create.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Create.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Create.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Create.razor.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T07:05:59.527Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TraineeCreate.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeCreate.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeCreate.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeCreate.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeCreate.razor",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:38:07.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TraineeDelete.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDelete.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDelete.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDelete.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDelete.razor",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:40:19.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TraineeDetails.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDetails.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDetails.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDetails.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDetails.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:38:55.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TraineeEdit.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeEdit.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeEdit.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeEdit.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeEdit.razor",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwC0AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:39:38.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TraineeIndex.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeIndex.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeIndex.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeIndex.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeIndex.razor",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:37:02.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Index.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Index.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Index.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Index.razor",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T06:58:52.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetTrainingsByTrainer.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTrainer.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTrainer.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTrainer.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTrainer.razor",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:44:59.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetTrainingsByTechnology.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTechnology.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTechnology.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTechnology.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTechnology.razor",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwCkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:43:55.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetTraineeByStatus.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByStatus.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByStatus.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByStatus.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByStatus.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:42:40.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetTraineeByEmployee.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByEmployee.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByEmployee.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByEmployee.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByEmployee.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T05:41:49.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Edit.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Edit.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Edit.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Edit.razor",
+              "ViewState": "AgIAACAAAAAAAAAAAAAqwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T07:06:34.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Details.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Details.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Details.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Details.razor",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T07:06:13.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Delete.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Delete.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Delete.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Delete.razor",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T07:06:55.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Create.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Create.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Create.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Create.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T07:05:49.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TechnologiesbyLevel.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\TechnologiesbyLevel.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\TechnologiesbyLevel.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\TechnologiesbyLevel.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\TechnologiesbyLevel.razor",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T11:05:59.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TechnologiesbyLevel.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\TechnologiesbyLevel.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\TechnologiesbyLevel.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\TechnologiesbyLevel.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\TechnologiesbyLevel.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:07:46.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TechnologyController.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TechnologyWebApi\\Controllers\\TechnologyController.cs",
+              "RelativeDocumentMoniker": "TechnologyWebApi\\Controllers\\TechnologyController.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TechnologyWebApi\\Controllers\\TechnologyController.cs",
+              "RelativeToolTip": "TechnologyWebApi\\Controllers\\TechnologyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:03:54.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Index.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Index.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Index.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Index.razor",
+              "ViewState": "AgIAADIAAAAAAAAAAAAkwEkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T09:55:15.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Trainersbytype.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Trainersbytype.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Trainersbytype.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Trainersbytype.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Trainersbytype.razor",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T06:53:08.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Program.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Program.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Program.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwC4AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:25:48.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Index.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Index.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Index.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Index.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:26:24.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Edit.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Edit.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Edit.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Edit.razor",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T05:20:10.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Details.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Details.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Details.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Details.razor",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T05:19:42.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Delete.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Delete.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Delete.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Delete.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Delete.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T05:20:35.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Create.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Create.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Create.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Create.razor",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T05:09:32.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Index.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Index.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Index.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Index.razor",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T05:08:13.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Details.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Details.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Details.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Details.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T09:27:19.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Details.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Details.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Details.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Details.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwCsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T06:28:22.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Edit.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Edit.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Edit.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Edit.razor",
+              "ViewState": "AgIAADIAAAAAAAAAAAAkwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T06:29:07.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Edit.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Edit.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Edit.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Edit.razor",
+              "ViewState": "AgIAACcAAAAAAAAAAAAqwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T09:27:41.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Delete.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Delete.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Delete.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Delete.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Delete.razor",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T09:28:02.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Create.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Create.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Create.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Create.razor",
+              "ViewState": "AgIAACIAAAAAAAAAAAAqwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T09:26:53.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Delete.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Delete.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Delete.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Delete.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Delete.razor",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T06:28:47.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Create.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Create.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Create.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Create.razor",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T06:27:38.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TraineeDelete.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDelete.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDelete.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDelete.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDelete.razor.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwB0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:40:54.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Edit.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Edit.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Edit.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Edit.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Edit.razor.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBoAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T07:06:45.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Index.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Index.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Index.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Index.razor",
+              "ViewState": "AgIAACoAAAAAAAAAAAAkwDgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-31T09:38:47.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TraineeCreate.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeCreate.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeCreate.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeCreate.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeCreate.razor.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:38:29.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Details.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Details.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Details.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Details.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Details.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T07:06:24.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Delete.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Delete.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Delete.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Delete.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Delete.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T07:07:07.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerWebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TrainerWebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerWebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TrainerWebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T11:09:46.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ZelisTrainingDB4Context.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Models\\ZelisTrainingDB4Context.cs",
+              "RelativeDocumentMoniker": "TrainingLibrary\\Models\\ZelisTrainingDB4Context.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Models\\ZelisTrainingDB4Context.cs",
+              "RelativeToolTip": "TrainingLibrary\\Models\\ZelisTrainingDB4Context.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:22:51.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "TraineeIndex.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeIndex.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeIndex.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeIndex.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeIndex.razor.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvw8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:37:19.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "dbo.Employee.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Employee.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Employee.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-31T08:56:24.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TraineeController.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingWebApi\\Controllers\\TraineeController.cs",
+              "RelativeDocumentMoniker": "TrainingWebApi\\Controllers\\TraineeController.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingWebApi\\Controllers\\TraineeController.cs",
+              "RelativeToolTip": "TrainingWebApi\\Controllers\\TraineeController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAswHUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:20:56.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\EmployeeWebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeWebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\EmployeeWebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeWebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T07:00:07.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "TrainingController.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingWebApi\\Controllers\\TrainingController.cs",
+              "RelativeDocumentMoniker": "TrainingWebApi\\Controllers\\TrainingController.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingWebApi\\Controllers\\TrainingController.cs",
+              "RelativeToolTip": "TrainingWebApi\\Controllers\\TrainingController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:59:56.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "GetTraineeByEmployee.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByEmployee.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByEmployee.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByEmployee.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByEmployee.razor.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBsAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:42:15.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "GetTrainingsByTrainer.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTrainer.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTrainer.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTrainer.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTrainer.razor.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:45:23.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "GetTrainingsByTechnology.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTechnology.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTechnology.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTechnology.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTrainingsByTechnology.razor.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:44:27.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "TraineeEdit.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeEdit.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeEdit.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeEdit.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeEdit.razor.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:40:00.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "GetTraineeByStatus.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByStatus.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByStatus.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByStatus.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\GetTraineeByStatus.razor.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA3wBsAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:43:07.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "TraineeDetails.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDetails.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDetails.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDetails.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\TraineeDetails.razor.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:39:23.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "UserLibrary.csproj",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserLibrary\\UserLibrary.csproj",
+              "RelativeDocumentMoniker": "..\\UserLibrary\\UserLibrary.csproj",
+              "ToolTip": "C:\\Blazor\\Project\\UserLibrary\\UserLibrary.csproj",
+              "RelativeToolTip": "..\\UserLibrary\\UserLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T10:37:24.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Index.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Index.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Index.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainings\\Index.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainings\\Index.razor.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T07:05:38.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Trainee.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Trainee.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Models\\Trainee.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Trainee.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Models\\Trainee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T05:49:27.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwCgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T07:02:53.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "Training.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Training.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Models\\Training.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Training.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Models\\Training.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T07:01:57.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserWebApi\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "..\\UserWebApi\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserWebApi\\Controllers\\UserController.cs",
+              "RelativeToolTip": "..\\UserWebApi\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowCEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:22:26.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "BrowserStorageService.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Authentication\\BrowserStorageService.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Authentication\\BrowserStorageService.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Authentication\\BrowserStorageService.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Authentication\\BrowserStorageService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:16:05.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "CustomAuthStateProvider.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Authentication\\CustomAuthStateProvider.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Authentication\\CustomAuthStateProvider.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Authentication\\CustomAuthStateProvider.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Authentication\\CustomAuthStateProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:16:32.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserLibrary\\Models\\UserRole.cs",
+              "RelativeDocumentMoniker": "..\\UserLibrary\\Models\\UserRole.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserLibrary\\Models\\UserRole.cs",
+              "RelativeToolTip": "..\\UserLibrary\\Models\\UserRole.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowBcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:02:55.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserLibrary\\Models\\User.cs",
+              "RelativeDocumentMoniker": "..\\UserLibrary\\Models\\User.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserLibrary\\Models\\User.cs",
+              "RelativeToolTip": "..\\UserLibrary\\Models\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:02:56.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "EFUserRepository.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserLibrary\\Repos\\EFUserRepository.cs",
+              "RelativeDocumentMoniker": "..\\UserLibrary\\Repos\\EFUserRepository.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserLibrary\\Repos\\EFUserRepository.cs",
+              "RelativeToolTip": "..\\UserLibrary\\Repos\\EFUserRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:15:28.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "UserDBContext.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserLibrary\\Models\\UserDBContext.cs",
+              "RelativeDocumentMoniker": "..\\UserLibrary\\Models\\UserDBContext.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserLibrary\\Models\\UserDBContext.cs",
+              "RelativeToolTip": "..\\UserLibrary\\Models\\UserDBContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADgvxUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:02:56.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T10:02:08.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Register.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Register.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Register.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Register.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Register.razor.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:02:09.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Login.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Login.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Login.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Login.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Login.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:57:59.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Login.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Login.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Login.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T09:57:45.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserWebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "..\\UserWebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Blazor\\Project\\UserWebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "..\\UserWebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-30T05:40:21.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\AuthenticationWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "AuthenticationWebApi\\Program.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\AuthenticationWebApi\\Program.cs",
+              "RelativeToolTip": "AuthenticationWebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:30:11.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Register.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Register.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Register.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Register.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Register.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T09:01:50.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "dbo.UserRoles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/UserDB/True/SqlTable/dbo.UserRoles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/UserDB/True/SqlTable/dbo.UserRoles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-30T07:29:21.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "dbo.Roles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/UserDB/True/SqlTable/dbo.Roles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/UserDB/True/SqlTable/dbo.Roles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-30T07:29:27.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "dbo.Users.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/UserDB/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/UserDB/True/SqlTable/dbo.Users.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-30T07:04:57.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\AuthenticationWebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AuthenticationWebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\AuthenticationWebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AuthenticationWebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-29T09:29:03.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\EmployeeWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeWebApi\\Program.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\EmployeeWebApi\\Program.cs",
+              "RelativeToolTip": "EmployeeWebApi\\Program.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAqwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:46:54.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "..\\UserWebApi\\Program.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserWebApi\\Program.cs",
+              "RelativeToolTip": "..\\UserWebApi\\Program.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAQwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:50:51.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Index.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Index.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Index.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Index.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Index.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:09:21.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Trainersbytype.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Trainersbytype.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Trainersbytype.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Trainersbytype.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Trainersbytype.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T06:53:23.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Edit.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Edit.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Edit.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Edit.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Edit.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:20:23.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Details.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Details.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Details.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Details.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Details.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:20:00.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Delete.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Delete.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Delete.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Delete.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Delete.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:20:51.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Create.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Create.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Create.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Trainers\\Create.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Trainers\\Create.razor.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:19:28.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Edit.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Edit.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Edit.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Edit.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Edit.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:27:52.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Details.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Details.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Details.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Details.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Details.razor.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:27:32.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Delete.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Delete.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Delete.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Delete.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Delete.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:28:15.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Create.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Create.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Create.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Technologies\\Create.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Technologies\\Create.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:27:10.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Index.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Index.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Index.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Index.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Index.razor.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvwcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:28:09.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "Edit.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Edit.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Edit.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Edit.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Edit.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:29:19.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Details.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Details.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Details.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Details.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Details.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:28:36.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "Delete.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Delete.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Delete.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Delete.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Delete.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:28:59.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "Create.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Create.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Create.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Employees\\Create.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Employees\\Create.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T06:27:51.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "TrainerWebApi\\Program.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerWebApi\\Program.cs",
+              "RelativeToolTip": "TrainerWebApi\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:48:58.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingApiGateway\\Program.cs",
+              "RelativeDocumentMoniker": "TrainingApiGateway\\Program.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingApiGateway\\Program.cs",
+              "RelativeToolTip": "TrainingApiGateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:38:00.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "TrainingWebApi\\Program.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingWebApi\\Program.cs",
+              "RelativeToolTip": "TrainingWebApi\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwBkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T10:06:04.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TechnologyWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "TechnologyWebApi\\Program.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TechnologyWebApi\\Program.cs",
+              "RelativeToolTip": "TechnologyWebApi\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T11:48:35.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "EmployeeWebApi.csproj",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\EmployeeWebApi\\EmployeeWebApi.csproj",
+              "RelativeDocumentMoniker": "EmployeeWebApi\\EmployeeWebApi.csproj",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\EmployeeWebApi\\EmployeeWebApi.csproj",
+              "RelativeToolTip": "EmployeeWebApi\\EmployeeWebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T09:02:17.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserLibrary\\Repos\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "..\\UserLibrary\\Repos\\IUserRepository.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserLibrary\\Repos\\IUserRepository.cs",
+              "RelativeToolTip": "..\\UserLibrary\\Repos\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:15:50.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserWebApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "..\\UserWebApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserWebApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "..\\UserWebApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:22:00.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\_Imports.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\_Imports.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\_Imports.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T06:12:10.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\App.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\App.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\App.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T06:06:20.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "UserDetails.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\UserDetails.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Models\\UserDetails.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\UserDetails.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Models\\UserDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T05:54:47.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "Home.razor.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Home.razor.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Home.razor.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Home.razor.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Home.razor.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:13:11.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Pages\\Home.razor",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Pages\\Home.razor",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T06:11:07.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "ISession.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\ISession.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Models\\ISession.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\ISession.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Models\\ISession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T05:53:18.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingWebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TrainingWebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingWebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TrainingWebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T11:10:15.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\AuthenticationWebApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthenticationWebApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\AuthenticationWebApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuthenticationWebApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:29:58.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Models\\Trainer.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Trainer.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Models\\Trainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T05:07:07.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Models\\Employee.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Employee.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T05:52:11.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "Technology.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Technology.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Models\\Technology.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Technology.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Models\\Technology.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:29:34.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "ZelisTechnologyDBContext.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TechnologyLibrary\\Models\\ZelisTechnologyDBContext.cs",
+              "RelativeDocumentMoniker": "TechnologyLibrary\\Models\\ZelisTechnologyDBContext.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TechnologyLibrary\\Models\\ZelisTechnologyDBContext.cs",
+              "RelativeToolTip": "TechnologyLibrary\\Models\\ZelisTechnologyDBContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:54:05.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Session.cs",
+              "RelativeDocumentMoniker": "..\\TraniningPortalBlazorApp\\Models\\Session.cs",
+              "ToolTip": "C:\\Blazor\\Project\\TraniningPortalBlazorApp\\Models\\Session.cs",
+              "RelativeToolTip": "..\\TraniningPortalBlazorApp\\Models\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T05:53:54.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "UserWebApi.csproj",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserWebApi\\UserWebApi.csproj",
+              "RelativeDocumentMoniker": "..\\UserWebApi\\UserWebApi.csproj",
+              "ToolTip": "C:\\Blazor\\Project\\UserWebApi\\UserWebApi.csproj",
+              "RelativeToolTip": "..\\UserWebApi\\UserWebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-27T10:20:38.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 138,
+              "Title": "20251027101346_Initial.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserLibrary\\Migrations\\20251027101346_Initial.cs",
+              "RelativeDocumentMoniker": "..\\UserLibrary\\Migrations\\20251027101346_Initial.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserLibrary\\Migrations\\20251027101346_Initial.cs",
+              "RelativeToolTip": "..\\UserLibrary\\Migrations\\20251027101346_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:13:46.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "20251027101143_Initial.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserLibrary\\Migrations\\20251027101143_Initial.cs",
+              "RelativeDocumentMoniker": "..\\UserLibrary\\Migrations\\20251027101143_Initial.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserLibrary\\Migrations\\20251027101143_Initial.cs",
+              "RelativeToolTip": "..\\UserLibrary\\Migrations\\20251027101143_Initial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:11:43.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserLibrary\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "..\\UserLibrary\\Models\\Role.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserLibrary\\Models\\Role.cs",
+              "RelativeToolTip": "..\\UserLibrary\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:02:56.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "UserException.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\UserLibrary\\Models\\UserException.cs",
+              "RelativeDocumentMoniker": "..\\UserLibrary\\Models\\UserException.cs",
+              "ToolTip": "C:\\Blazor\\Project\\UserLibrary\\Models\\UserException.cs",
+              "RelativeToolTip": "..\\UserLibrary\\Models\\UserException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:02:56.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "EFTraineeRepository.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Repos\\EFTraineeRepository.cs",
+              "RelativeDocumentMoniker": "TrainingLibrary\\Repos\\EFTraineeRepository.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Repos\\EFTraineeRepository.cs",
+              "RelativeToolTip": "TrainingLibrary\\Repos\\EFTraineeRepository.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T09:06:47.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "dbo.Trainee.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Trainee.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Trainee.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-08T12:18:40.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "dbo.Training.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Training.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Training.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-08T12:18:48.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "dbo.Trainer.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Trainer.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Trainer.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-08T10:48:54.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "dbo.Technology.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Technology.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ZelisTrainingDB4/True/SqlTable/dbo.Technology.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-08T12:16:43.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "dbo.Emp.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EMPLOYEEDB/True/SqlTable/dbo.Emp.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/EMPLOYEEDB/True/SqlTable/dbo.Emp.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-08T12:02:05.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "ITraineeRepository.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Repos\\ITraineeRepository.cs",
+              "RelativeDocumentMoniker": "TrainingLibrary\\Repos\\ITraineeRepository.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Repos\\ITraineeRepository.cs",
+              "RelativeToolTip": "TrainingLibrary\\Repos\\ITraineeRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:32:47.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "EFTrainingRepository.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Repos\\EFTrainingRepository.cs",
+              "RelativeDocumentMoniker": "TrainingLibrary\\Repos\\EFTrainingRepository.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Repos\\EFTrainingRepository.cs",
+              "RelativeToolTip": "TrainingLibrary\\Repos\\EFTrainingRepository.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAowMoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T09:57:42.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 126,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingWebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "TrainingWebApi\\appsettings.json",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingWebApi\\appsettings.json",
+              "RelativeToolTip": "TrainingWebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T10:26:55.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 127,
+              "Title": "ITrainingRepository.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Repos\\ITrainingRepository.cs",
+              "RelativeDocumentMoniker": "TrainingLibrary\\Repos\\ITrainingRepository.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Repos\\ITrainingRepository.cs",
+              "RelativeToolTip": "TrainingLibrary\\Repos\\ITrainingRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T09:33:25.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 128,
+              "Title": "TrainerController.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerWebApi\\Controllers\\TrainerController.cs",
+              "RelativeDocumentMoniker": "TrainerWebApi\\Controllers\\TrainerController.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerWebApi\\Controllers\\TrainerController.cs",
+              "RelativeToolTip": "TrainerWebApi\\Controllers\\TrainerController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwEkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:25:16.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 129,
+              "Title": "Training.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Models\\Training.cs",
+              "RelativeDocumentMoniker": "TrainingLibrary\\Models\\Training.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingLibrary\\Models\\Training.cs",
+              "RelativeToolTip": "TrainingLibrary\\Models\\Training.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAACBjwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T12:58:26.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 130,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingApiGateway\\appsettings.json",
+              "RelativeDocumentMoniker": "TrainingApiGateway\\appsettings.json",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingApiGateway\\appsettings.json",
+              "RelativeToolTip": "TrainingApiGateway\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T11:42:38.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 131,
+              "Title": "TrainingApiGateway.csproj",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingApiGateway\\TrainingApiGateway.csproj",
+              "RelativeDocumentMoniker": "TrainingApiGateway\\TrainingApiGateway.csproj",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainingApiGateway\\TrainingApiGateway.csproj",
+              "RelativeToolTip": "TrainingApiGateway\\TrainingApiGateway.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T11:37:38.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 132,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\EmployeeWebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeWebApi\\appsettings.json",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\EmployeeWebApi\\appsettings.json",
+              "RelativeToolTip": "EmployeeWebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T11:07:49.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 133,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerLibrary\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "TrainerLibrary\\Models\\Trainer.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerLibrary\\Models\\Trainer.cs",
+              "RelativeToolTip": "TrainerLibrary\\Models\\Trainer.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAmwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:14:18.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 134,
+              "Title": "ZelisTrainerDBContext.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerLibrary\\Models\\ZelisTrainerDBContext.cs",
+              "RelativeDocumentMoniker": "TrainerLibrary\\Models\\ZelisTrainerDBContext.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerLibrary\\Models\\ZelisTrainerDBContext.cs",
+              "RelativeToolTip": "TrainerLibrary\\Models\\ZelisTrainerDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:07:01.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 135,
+              "Title": "TrainerException.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerLibrary\\Models\\TrainerException.cs",
+              "RelativeDocumentMoniker": "TrainerLibrary\\Models\\TrainerException.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TrainerLibrary\\Models\\TrainerException.cs",
+              "RelativeToolTip": "TrainerLibrary\\Models\\TrainerException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:06:10.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 136,
+              "Title": "TechnologyException.cs",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TechnologyLibrary\\Models\\TechnologyException.cs",
+              "RelativeDocumentMoniker": "TechnologyLibrary\\Models\\TechnologyException.cs",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\TechnologyLibrary\\Models\\TechnologyException.cs",
+              "RelativeToolTip": "TechnologyLibrary\\Models\\TechnologyException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T04:53:24.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 137,
+              "Title": "EmployeeLibrary.csproj",
+              "DocumentMoniker": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\EmployeeLibrary\\EmployeeLibrary.csproj",
+              "RelativeDocumentMoniker": "EmployeeLibrary\\EmployeeLibrary.csproj",
+              "ToolTip": "C:\\Blazor\\Project\\Zelis Training Portal using DotNet Full Stack and Azure\\EmployeeLibrary\\EmployeeLibrary.csproj",
+              "RelativeToolTip": "EmployeeLibrary\\EmployeeLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-01T04:02:51.969Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
